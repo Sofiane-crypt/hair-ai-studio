@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "ai": "^6.0.116",
+    "lucide-react": "^0.577.0"
+  }
+}
